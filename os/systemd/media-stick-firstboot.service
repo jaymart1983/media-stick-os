@@ -1,0 +1,12 @@
+[Unit]
+Description=Media Stick OS First-Boot Config Loader
+After=local-fs.target
+Before=network-pre.target media-stick-cec-bridge.service media-stick-kiosk.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/media-stick/first-boot.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

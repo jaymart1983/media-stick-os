@@ -1,0 +1,15 @@
+[Unit]
+Description=Media Stick OS HDMI-CEC & mpv Bridge Daemon
+After=media-stick-firstboot.service network-online.target ydotoold.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=-/etc/media-stick/env
+RuntimeDirectory=media-stick
+ExecStart=/usr/local/bin/cec-bridge
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+# Media Stick OS - First-Boot Configuration
+# Copy this file to the FAT32 /boot (or /boot/firmware) partition as `media-stick.conf`
+# before inserting the microSD card into your Raspberry Pi 4 or Radxa Zero 3W.
+
+# Wi-Fi credentials (leave blank if using Ethernet)
+WIFI_SSID="MyHomeWiFi"
+WIFI_PSK="change-me-passphrase"
+WIFI_COUNTRY="US"
+
+# Base URL of your self-hosted media server (kiosk opens ${MEDIA_SERVER_URL}/tv)
+MEDIA_SERVER_URL="https://media.example.com"
+
+# Enable HDMI bitstream audio passthrough (AC3/E-AC3/DTS) to TV/AVR
+AUDIO_PASSTHROUGH="true"
+
+# Board profile: rpi4 | radxa-zero-3w
+BOARD_PROFILE="rpi4"

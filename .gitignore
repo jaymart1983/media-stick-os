@@ -1,0 +1,14 @@
+# Build artifacts & images
+/bin/
+/dist/
+/out/
+*.img
+*.img.xz
+*.img.gz
+
+# Local config with real Wi-Fi/server credentials
+media-stick.conf
+.env
+.env.*
+!.env.example
+!*.conf.example
